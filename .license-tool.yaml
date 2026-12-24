@@ -1,0 +1,16 @@
+license: Apache-2.0
+holder: KofTwntyTwo LLC
+year: 2021-2026
+style: reuse+notice
+manage_license_file: true
+include: []
+exclude: []
+policy:
+    required: ""
+    allow: []
+    deny: []
+    fail_on:
+        - missing-header
+        - unknown-license
+        - policy-violation
+file_types: {}
